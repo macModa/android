@@ -1,0 +1,18 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+node_modules
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Bases de données locales
+db.sqlite3
+
+
+
+# Fichiers système
+.DS_Store
+Thumbs.db
